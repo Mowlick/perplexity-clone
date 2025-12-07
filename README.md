@@ -2,13 +2,28 @@
 
 A complete Perplexity AI clone built with Flutter frontend and Python FastAPI backend, featuring real-time streaming responses and web search integration.
 
-## Screenshots
+## 📸 Screenshots
 
-| Main Interface | Search Results |
-|----------------|----------------|
-| ![Main Interface](assets/screenshots/interface.png) | ![Search Results](assets/screenshots/search.png) |
+### 🖥️ Main Interface  
+The main interface provides a clean, distraction-free layout inspired by Perplexity AI.  
+It features a centered search bar, animated prompts, and a fully responsive dark UI designed  
+for mobile, tablet, and desktop. The design focuses on clarity, simplicity, and fast access  
+to AI-powered search.
 
-> **Note**: Add your screenshots to the `assets/screenshots/` directory with names `interface.png` and `search.png`
+![Main Interface](assets/screenshots/interface.png)
+
+---
+
+### 🔎 Search Results  
+The search results screen displays the complete real-time response experience:  
+streamed answers, automatically discovered images, ranked sources with snippets,  
+and step-by-step processing. Each response is organized into separate tabs  
+(Answer, Images, Sources, Steps) for easy navigation and a smooth, intuitive flow.
+
+![Search Results](assets/screenshots/search.png)
+
+
+
 
 ## Features
 
